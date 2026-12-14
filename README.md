@@ -1,6 +1,6 @@
 # Privacy Policy for Friends&Fences
 
-Last updated: 12 August 2026
+Last updated: 14 December 2026
 
 Friends&Fences ("we", "our", or "us") respects your privacy and is committed to protecting it. This Privacy Policy explains what information is collected when you use our game, how it is used, and the choices you have.
 
@@ -16,7 +16,15 @@ Friends&Fences ("we", "our", or "us") respects your privacy and is committed to 
 
 **Purchases.** In-app purchases are processed by Apple. We receive purchase events (product and price) for analytics, but we never see or store your payment details.
 
-**What we do NOT collect.** The game does not require an account. We do not collect your name, email address, contacts, photos, or precise location. The augmented-reality camera feed is processed entirely on your device and is never stored or sent to us. In local multiplayer, a preview image of the scanned room and gameplay data are shared directly with nearby players on your local network only.
+**What we do NOT collect.** The game does not require an account. We do not collect your name, email address, contacts, photos, or precise location. The augmented-reality camera feed is processed entirely on your device and is never stored or sent to us. In local multiplayer, a preview image of the scanned room and gameplay data are shared directly with nearby players on your local network only. Online multiplayer is described in the next section.
+
+## Online Multiplayer and Voice Chat
+
+Online matches use Apple [Game Center](https://www.apple.com/legal/privacy/). To play online, you sign in to Game Center; Apple provides us with a game-scoped player identifier, and your Game Center nickname may be shown to the other players in your room. Matches are joined by a room code or an invite link; the link is served from our website and contains only the room code.
+
+During a match, gameplay data (your position, actions, avatar appearance and the weapon skin you chose) is sent to the other players in the room through Game Center.
+
+**Voice chat ("walkie-talkie").** The game uses the microphone only while you hold the talk button in an online match, and only after you allow microphone access. Your voice is transmitted in real time to the players in your room and is not recorded or stored by us. You can play without allowing the microphone, you can mute other players, and you can report a player to us from the game.
 
 ## Third-Party Partners
 
@@ -26,7 +34,9 @@ We work with the following categories of partners, which may process the data de
 
 **Attribution (measuring where installs come from):** [AppsFlyer](https://www.appsflyer.com/legal/services-privacy-policy/), [Meta (Facebook SDK)](https://www.facebook.com/privacy/policy/).
 
-**Advertising:** [AppLovin MAX](https://legal.applovin.com/privacy/) and its mediated ad networks, including Google [AdMob / Ad Manager](https://policies.google.com/privacy), [Meta Audience Network](https://www.facebook.com/privacy/policy/), [Unity Ads](https://unity.com/legal/privacy-policy), [ironSource](https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/), [Mintegral](https://www.mintegral.com/en/privacy/), [Pangle](https://www.pangleglobal.com/privacy), [InMobi](https://www.inmobi.com/privacy-policy/), [Liftoff](https://liftoff.io/privacy-policy/), [DT Exchange](https://www.digitalturbine.com/privacy-policy/), [BidMachine](https://bidmachine.io/privacy-policy/), and [Moloco](https://www.moloco.com/privacy-policy).
+**Advertising:** Google [AdMob](https://policies.google.com/privacy) and the ad networks it works with through mediation: [Unity Ads](https://unity.com/legal/privacy-policy), [Meta Audience Network](https://www.facebook.com/privacy/policy/), [Liftoff Monetize](https://liftoff.io/privacy-policy/) and [Moloco](https://www.moloco.com/privacy-policy). Learn [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). Versions of the game released before December 2026 use AppLovin MAX and its mediated ad networks ([AppLovin privacy policy](https://legal.applovin.com/privacy/)).
+
+**Online play:** Apple [Game Center](https://www.apple.com/legal/privacy/).
 
 **App services:** [Firebase](https://firebase.google.com/support/privacy) (Google) for remote configuration of the game.
 
