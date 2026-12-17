@@ -1,12 +1,12 @@
 # Privacy Policy for Friends&Fences
 
-Last updated: 14 December 2026
+Last updated: 18 December 2026
 
 Friends&Fences ("we", "our", or "us") respects your privacy and is committed to protecting it. This Privacy Policy explains what information is collected when you use our game, how it is used, and the choices you have.
 
 ## Information We Collect
 
-**Device and advertising identifiers.** With your permission (see "Tracking and Your Choices" below), we and our partners collect device identifiers such as the Apple advertising identifier (IDFA) and vendor identifier (IDFV) to measure advertising campaigns and show relevant ads.
+**Device and advertising identifiers.** With your permission (see "Tracking and Your Choices" below), we and our partners collect device identifiers such as the Apple advertising identifier (IDFA) and vendor identifier (IDFV) to show relevant ads and measure their performance.
 
 **Usage and analytics data.** We collect information about how you play — sessions, screens viewed, levels started and completed, in-game events and purchases, device model, OS version, language, and approximate region (derived from IP address). This helps us understand how players engage with the game and improve it.
 
@@ -30,11 +30,9 @@ During a match, gameplay data (your position, actions, avatar appearance and the
 
 We work with the following categories of partners, which may process the data described above under their own privacy policies:
 
-**Analytics:** [AppMetrica](https://yandex.com/legal/confidential/) (Yandex), [GameAnalytics](https://gameanalytics.com/privacy/).
+**Analytics:** [AppMetrica](https://yandex.com/legal/confidential/) (Yandex).
 
-**Attribution (measuring where installs come from):** [AppsFlyer](https://www.appsflyer.com/legal/services-privacy-policy/), [Meta (Facebook SDK)](https://www.facebook.com/privacy/policy/).
-
-**Advertising:** Google [AdMob](https://policies.google.com/privacy) and the ad networks it works with through mediation: [Unity Ads](https://unity.com/legal/privacy-policy), [Meta Audience Network](https://www.facebook.com/privacy/policy/), [Liftoff Monetize](https://liftoff.io/privacy-policy/) and [Moloco](https://www.moloco.com/privacy-policy). Learn [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). Versions of the game released before December 2026 use AppLovin MAX and its mediated ad networks ([AppLovin privacy policy](https://legal.applovin.com/privacy/)).
+**Advertising:** Google [AdMob](https://policies.google.com/privacy) and the ad networks it works with through mediation: [Unity Ads](https://unity.com/legal/privacy-policy), [Meta Audience Network](https://www.facebook.com/privacy/policy/), [Liftoff Monetize](https://liftoff.io/privacy-policy/) and [Moloco](https://www.moloco.com/privacy-policy). Learn [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). Versions of the game released before December 2026 use AppLovin MAX and its mediated ad networks ([AppLovin privacy policy](https://legal.applovin.com/privacy/)), and also [GameAnalytics](https://gameanalytics.com/privacy/) for analytics and [AppsFlyer](https://www.appsflyer.com/legal/services-privacy-policy/) and the [Meta (Facebook) SDK](https://www.facebook.com/privacy/policy/) for install attribution.
 
 **Online play:** Apple [Game Center](https://www.apple.com/legal/privacy/).
 
@@ -51,7 +49,6 @@ We work with the following categories of partners, which may process the data de
 ## How We Use Your Information
 
 - To operate, maintain, and improve the game.
-- To measure which advertising campaigns bring players to the game.
 - To show ads, including optional rewarded ads, and measure their performance.
 - To analyze gameplay patterns and player engagement.
 - To find and fix crashes and performance problems.
